@@ -1,0 +1,41 @@
+candidate_id,degree,experience_years,skills,projects,certifications
+C-001,B.E. CSE,2,Python;SQL;Excel;Tableau,Sales data dashboard in Tableau,Python Programming
+C-002,B.Tech IT,4,Python;SQL;Power BI;Pandas,Customer churn analysis with Pandas,Microsoft Power BI Data Analyst
+C-003,M.Sc Data Science,3,Python;SQL;Pandas;scikit-learn;Tableau,Loan default prediction model,None
+C-004,B.Sc Computer Science,1,Python;Excel;SQL,Student marks analysis in Excel,None
+C-005,MCA,5,Java;Spring Boot;SQL;REST APIs;Docker,Inventory REST service with Spring Boot,Oracle Java SE Certified
+C-006,B.E. CSE,0,HTML;CSS;JavaScript,Personal portfolio website,None
+C-007,B.Tech IT,6,JavaScript;React;Node.js;MongoDB;Git,E-commerce web app with React and Node.js,Meta Front-End Developer
+C-008,M.Tech AI,2,Python;TensorFlow;NumPy;Pandas;Deep Learning,Image classifier for plant diseases,TensorFlow Developer Certificate
+C-009,B.E. ECE,3,Python;Embedded C;MATLAB;SQL,Sensor data logger with Python scripts,None
+C-010,MBA,4,Excel;Power BI;SQL;Statistics,Retail KPI reporting in Power BI,Six Sigma Green Belt
+C-011,B.E. CSE,7,Docker;Kubernetes;AWS;Linux;CI/CD;Git,Automated deployment pipeline on AWS,AWS Solutions Architect Associate
+C-012,BCA,1,HTML;CSS;JavaScript;PHP,Library management website in PHP,None
+C-013,M.Sc Data Science,5,Python;SQL;Pandas;Tableau;Statistics;A/B Testing,Marketing experiment analysis,Google Data Analytics
+C-014,B.Tech IT,2,Python;Streamlit;Pandas;Groq;Prompt Engineering,Resume summariser app using an LLM,Prompt Engineering Fundamentals
+C-015,M.Tech AI,4,Python;PyTorch;NLP;LLMs;Prompt Engineering,Text classification with transformer models,Deep Learning Specialization
+C-016,B.E. CSE,3,Python;Django;SQL;REST APIs;Git,Task management API with Django,None
+C-017,B.Sc Statistics,2,R;Excel;SQL;Statistics,Survey data analysis in R,None
+C-018,B.E. Mechanical,5,AutoCAD;SolidWorks;Excel,Gearbox design project,SolidWorks Associate
+C-019,MCA,3,C#;.NET;SQL;Azure,Appointment booking system on .NET,Azure Fundamentals
+C-020,B.Tech IT,8,Java;Spring Boot;Microservices;Docker;Kubernetes;SQL,Payments microservices platform,Certified Kubernetes Application Developer
+C-021,B.E. CSE,1,Python;Pandas;NumPy;Matplotlib,Weather data visualisation notebook,Python for Data Science
+C-022,M.Sc Computer Science,2,Python;SQL;Tableau;Power BI;Excel,Hospital admissions dashboard,Tableau Desktop Specialist
+C-023,B.E. EEE,4,Python;PLC Programming;SCADA;Excel,Factory monitoring panel,None
+C-024,B.Tech IT,3,TypeScript;React;Next.js;CSS;Git,Recipe sharing web app in Next.js,None
+C-025,MBA,6,Excel;SQL;Tableau;Stakeholder Management,Supply chain analytics reporting,PMP
+C-026,M.Tech AI,1,Python;scikit-learn;Pandas;SQL,House price regression model,Machine Learning by Stanford Online
+C-027,B.E. CSE,9,Python;SQL;Airflow;Spark;AWS;Pandas,Batch data pipeline on AWS,AWS Data Engineer Associate
+C-028,BCA,2,Python;SQL;Excel,Attendance tracker using SQLite,None
+C-029,B.Sc Computer Science,4,Java;SQL;JUnit;Git,Banking console application,None
+C-030,B.E. CSE,2,Python;Flask;SQL;Docker,URL shortener service in Flask,None
+C-031,M.Sc Data Science,1,Python;Pandas;SQL;Power BI,COVID-19 trends dashboard,None
+C-032,B.Tech IT,5,Python;SQL;Tableau;Power BI;Excel;Statistics,Executive sales reporting suite,Tableau Certified Data Analyst
+C-033,MBA,2,Excel;PowerPoint;Market Research,Brand awareness survey study,None
+C-034,B.E. CSE,3,Python;LLMs;Prompt Engineering;Streamlit;Git,FAQ chatbot using a hosted LLM API,None
+C-035,B.E. ECE,6,Python;Linux;Networking;Git,Network monitoring scripts,CCNA
+C-036,MCA,4,Python;SQL;Pandas;Tableau,Telecom customer segmentation,None
+C-037,B.Tech IT,0,Python;SQL,Mini project on movie ratings data,None
+C-038,M.Sc Computer Science,6,Python;SQL;Tableau;Power BI;Statistics;Excel,Insurance claims analytics platform,Microsoft Power BI Data Analyst
+C-039,B.E. CSE,3,Python;SQL;Pandas;Tableau,Retail sales analysis dashboard,Google Data Analytics
+C-040,B.E. CSE,3,Python;SQL;Pandas;Tableau,Retail sales analysis dashboard,Google Data Analytics
